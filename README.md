@@ -1,10 +1,10 @@
-# G.E.N.E.S.I.S. 🧬
+# G.E.N.E.S.I.S.
 
 **Garage for Engineering, Nucleotides, Experiments, Sequences, Intelligence & Science**
 
 A growing "garage" of building blocks for biology. The first pipeline takes a raw DNA sequence and turns it into an explained protein-level result.
 
-> 🚧 **Status:** in active development. The pipeline code is being pushed in stages.
+> **Status:** in active development. The pipeline code is being pushed in stages.
 
 ## Pipeline
 
